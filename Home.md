@@ -46,9 +46,22 @@ log files: One for database accesses and one for the schedule planning. These
 are of no importance to the regular user, but might contain information relevant
 for bug reports.
 
+## Add and Delete Entries
+
+Most dialogs provide two buttons for adding and deleting entries to their
+tables. The add button will open a separate window to enter the necessary data
+for a new entry. Note that deleting of multiple entries at once is not possible
+at the moment.
+
+## Search
+
+The search field in the upper area of each dialog is used to filter the entries
+of the table. Since not all fields are defined as search criteria, the wiki page
+of each dialog contains a complete list which fields are used for filtering.
+
 ## Structure of this Wiki
 
 Each table dialog of the application has its own dedicated page in this wiki.
 Each of those pages will contain information about the special properties of the
-respective dialog. Common features are concluded in the _General Information_
+respective dialog. Common features are summarized in the _General Information_
 section of this page.
