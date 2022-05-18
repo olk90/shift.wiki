@@ -46,14 +46,14 @@ log files: One for database accesses and one for the schedule planning. These
 are of no importance to the regular user, but might contain information relevant
 for bug reports.
 
-## Add and Delete Entries
+### Add and Delete Entries
 
 Most dialogs provide two buttons for adding and deleting entries to their
 tables. The add button will open a separate window to enter the necessary data
 for a new entry. Note that deleting of multiple entries at once is not possible
 at the moment.
 
-## Search
+### Search
 
 The search field in the upper area of each dialog is used to filter the entries
 of the table. Since not all fields are defined as search criteria, the wiki page
