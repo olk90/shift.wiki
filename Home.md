@@ -9,6 +9,12 @@ moment not supported. On the initial launch of the app a file named `shift.db`
 is created in the root directory of the program. This file will be the default
 database until another `db` file is selected.
 
+Note that the app will create a directoy named `.shift` in your local user's
+home directory. In there lies a file `config.json`. This file stores the display
+language, the configured theme and the path to the last opened database. When
+the app is restarted, the referenced database will be loaded once again and you
+can start your shift planning, where you left off.
+
 ## General Information
 
 [[/img/employeeType.png]]
