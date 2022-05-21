@@ -19,6 +19,9 @@ can start your shift planning, where you left off.
 
 [[/img/employeeType.png]]
 
+The right side of each dialog contains a panel to edit the currently selected
+item. Available input fields vary in each dialog.
+
 The buttons in the upper part of the main window are availabe in each dialog.
 They provide funtionalities related to the application itself without any effect
 on the records stored in the database.
