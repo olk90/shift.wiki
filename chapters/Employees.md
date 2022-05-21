@@ -2,7 +2,7 @@ This dialog contains your whole personal available for schedule planning. The
 entries are ordered ascending by multiple fields: First by the score, then by
 the last name and after that by the first name.
 
-[[/img/employees.png]]
+[[/img/employee.png]]
 
 ## Fields
 
