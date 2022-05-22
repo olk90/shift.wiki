@@ -72,5 +72,6 @@ of each dialog contains a complete list which fields are used for filtering.
 
 Each table dialog of the application has its own dedicated page in this wiki.
 Each of those pages will contain information about the special properties of the
-respective dialog. Common features are summarized in the _General Information_
+respective dialog. Common features are summarized in the 
+_[General Information](https://github.com/olk90/shift/wiki#general-information)_
 section of this page.
