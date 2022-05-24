@@ -18,7 +18,7 @@ the shifts. It is still possible to fill these gaps manually.
 ## Buttons
 
 * **Create:** Create an empty schedule table for the selected month. Afterwards you may assign shifts manually before the automatic planning to make sure certain employees can cover shifts they might have requested. Manual assignment before the planning is not mandatory though.
-* **Plan:** This button triggers the automatic planning and fill the gaps with the remaining personal. For Further information see section _[Planning Criteria](https://github.com/olk90/shift/wiki/Planning#plannig-criteria)_.
+* **Plan:** This button triggers the automatic planning and fill the gaps with the remaining personal. For Further information see section _[Planning Criteria](https://github.com/olk90/shift/wiki/Planning#planning-criteria)_.
 * **Activate:** Once a schedule has been activated, changing the shifts is still possible, but the scores of the employees are adjusted.
 * **Clear:** Purges all shifts for the month and the planning can start over.
 * **Export:** Writes the selected month's schedule to an `xlsx` file.
